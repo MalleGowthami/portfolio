@@ -16408,7 +16408,7 @@ function Xx(e) {
     ],
   })(e);
 }
-const Yx = "/img/profile.jpeg";
+const Yx = "./img/profile.jpeg";
 function Zx() {
   const e = {
       animate: {
@@ -17328,28 +17328,28 @@ function ew() {
     {
       title: "Employee management system",
       description: "Secure user authentication",
-      image: "/img/image.png",
+      image: "./img/image.png",
       github: null,
       live: "https://employee-management-system-git-main-mallegowthami-dev.vercel.app",
     },
     {
       title: "google meet clone",
       description: "conferencing application",
-      image: "/img/FMS.png",
+      image: "./img/FMS.png",
       github: null,
       live: "https://drive.google.com/file/d/1_s8IXgcTv1cxMje1Fbu1irifIPl9vyg1/view?usp=drive_link",
     },
     {
       title: "online registration",
       description: "registration form",
-      image: "/img/MotoLab.png",
+      image: "./img/MotoLab.png",
       github: null,
       live: "https://registration-form-xi-pearl.vercel.app/",
     },
     {
       title: "job portal",
       description: "chances for job seekers",
-      image: "/img/VEG.png",
+      image: "./img/VEG.png",
       github: null,
       live: "https://job-portal-q67k63nyr-gowthami-4006a930.vercel.app/",
     },
@@ -17760,7 +17760,7 @@ const nw = [
       name: "Quiz-App",
       description:
         "Quiz App is a responsive and interactive application designed to test users knowledge on various topics",
-      html_url: "https://github.com/LEKKALA-BHASKAR/Quiz-App",
+      html_url: "https://github.com/MalleGowthami/Quiz-App",
       language: "TypeScript",
       stargazers_count: 0,
       forks_count: 0,
@@ -17793,7 +17793,7 @@ const nw = [
       id: 6,
       name: "AlarmClockApp",
       description: "Android alarm clock app with custom ringtones",
-      html_url: "https://github.com/LEKKALA-BHASKAR/AlarmClockApp",
+      html_url: "https://github.com/MalleGowthami/Login-page.git",
       language: "Java",
       stargazers_count: 0,
       forks_count: 0,
@@ -17827,7 +17827,7 @@ const nw = [
       id: 9,
       name: "TOO-do-LIST",
       description: "To-Do List App for Android",
-      html_url: "https://github.com/LEKKALA-BHASKAR/TOO-do-LIST",
+      html_url: "https://github.com/MalleGowthami/Login-page.git",
       language: "Java",
       stargazers_count: 0,
       forks_count: 0,
@@ -17838,7 +17838,7 @@ const nw = [
       id: 10,
       name: "TASK-manager",
       description: "Task management application",
-      html_url: "https://github.com/LEKKALA-BHASKAR/TASK-manager",
+      html_url: "https://github.com/MalleGowthami/TASK-manager",
       language: "Python",
       stargazers_count: 0,
       forks_count: 0,
