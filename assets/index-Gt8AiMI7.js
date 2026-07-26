@@ -17124,7 +17124,7 @@ function qx() {
       title: " Google cloud computing",
       issuer: "Elevate",
       date: "2025",
-      image: "/img/react.webp",
+      image: "./img/react.webp",
       link: "https://drive.google.com/file/d/1pzXQNkGsN8TAQbvid8tNuvk4hImxSHGP/view?usp=drive_link",
       color: "indigo",
     },
